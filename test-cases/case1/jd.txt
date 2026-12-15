@@ -1,0 +1,21 @@
+Python Developer - Northwind Analytics
+
+We are looking for a Python Developer to join our platform team and help build the services behind our analytics product.
+
+Responsibilities
+- Design, build and maintain REST APIs using Python (Django or Flask).
+- Write clean, tested code and review teammates' pull requests.
+- Work with PostgreSQL and optimize slow SQL queries.
+- Deploy services in Docker containers on AWS.
+- Set up CI/CD pipelines and monitor services in production.
+
+Requirements
+- 2+ years of professional Python experience.
+- Experience with Django or Flask, and REST API design.
+- Strong SQL skills; PostgreSQL preferred.
+- Familiarity with Docker and AWS.
+- Experience writing automated tests (pytest).
+
+Nice to have
+- Kubernetes, Redis, or Celery.
+- Experience with CI/CD tools such as GitHub Actions.

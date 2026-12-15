@@ -1,0 +1,5 @@
+{
+  "name": "resume-tailor",
+  "version": "1.0.0",
+  "description": "Tailors a resume (PDF or DOCX) to a job description in six checked stages, without inventing experience."
+}

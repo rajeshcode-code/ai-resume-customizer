@@ -10,3 +10,6 @@ node_modules/
 
 # OS Files
 .DS_Store
+
+# /tailor plugin test run results
+test-cases/*/output/
